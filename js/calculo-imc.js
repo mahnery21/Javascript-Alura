@@ -30,6 +30,7 @@ for (var i = 0; i < pacientes.length; i++) {
         alturaEhValida = false;
         tdImc.textContent = "Altura inválida";
         paciente.classList.add("paciente-invalido");
+        console.log("paciente INVALIDOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO")
     }
 
     if (pesoEhValido && alturaEhValida) {
